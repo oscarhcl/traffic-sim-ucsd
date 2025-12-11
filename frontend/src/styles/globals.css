@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Custom vehicle marker */
+.vehicle-marker {
+  background: #3b82f6;
+  border: 2px solid #1d4ed8;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+}
+
+/* Parking lot markers - reset Leaflet default icon styles */
+.parking-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.parking-marker-available {
+  background: #22c55e;
+}
+
+.parking-marker-moderate {
+  background: #eab308;
+}
+
+.parking-marker-full {
+  background: #ef4444;
+}
